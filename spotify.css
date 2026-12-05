@@ -1,0 +1,39 @@
+body {
+	margin:0px;
+	padding:0px;
+	background-color:black;
+}
+
+* {
+	box-sizing:border-box;
+}
+
+header {
+	width:100%;
+	padding:13px 0px;
+}
+
+.logo {
+	font-size:42px;
+	margin:1% 1%;
+	color:white;
+	display:inline-block;
+}
+
+.home {
+	font-size:29px;
+	color:white;
+	padding:8px 10px;
+	border-radius:50px;
+	display:inline-block;
+	background-color:#292929;
+	
+}
+
+.searchbar {
+	background-color:#292929;
+	padding:1% 2%%;
+	border-radius:50px;
+	border:none;
+	color:white;
+}
