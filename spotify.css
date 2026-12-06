@@ -2,38 +2,60 @@ body {
 	margin:0px;
 	padding:0px;
 	background-color:black;
-}
-
-* {
-	box-sizing:border-box;
+	color:white;
 }
 
 header {
 	width:100%;
-	padding:13px 0px;
+	background-color:red;
+	padding:18px 0px;
+	display:inline-block;
+	position:fixed
 }
 
-.logo {
-	font-size:42px;
-	margin:1% 1%;
-	color:white;
-	display:inline-block;
-}
-
-.home {
-	font-size:29px;
-	color:white;
-	padding:8px 10px;
-	border-radius:50px;
-	display:inline-block;
+.library {
+	width:22%;
 	background-color:#292929;
+	height:75%;
+	left:0px;
+	position:fixed;
+	margin:5% 1%;
+	border-radius:10px
+}
+
+.download {
+	width:22%;
+	background-color:#292929;
+	height:75%;
+	right:0px;
+	position:fixed;
+	margin:5% 1%;
+	border-radius:10px;
+}
+main {
+	width:46%;
+	background-color:#292929;
+	padding:50% 45px;
+	display:inline-block;
+	margin:5% 0% 0% 23.5%;
+	border-radius:10px 10px 0px 0px;
+}
+
+footer {
+	width:46%;
+	background-color:#292929;
+	height:30%;
+	display:inline-block;
+	margin:0px 0px 6.5% 23.5%;
+	padding:15% 45px;
+	border-radius:0px 0px 10px 10px;
+}
+
+section audio {
+	position:fixed;
+	background-color:black;
+	width:85%;
+	padding:15px 100px;
+	bottom:0px;
 	
-}
-
-.searchbar {
-	background-color:#292929;
-	padding:1% 2%%;
-	border-radius:50px;
-	border:none;
-	color:white;
 }
