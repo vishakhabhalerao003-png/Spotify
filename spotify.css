@@ -37,7 +37,7 @@ header div:hover {
 	border:1px solid grey;
 }
 
-.searchdiv {
+header div {
 	background-color:#292929;
 	border-radius:50px;
 	padding:5px 13%
@@ -56,13 +56,6 @@ header div:hover {
 
 .save{
 	font-size:26px;
-}
-
-.savediv {
-	background-color:#292929;
-	border-radius:50px;
-	padding:1px 36px;
-	border:1px solid grey
 }
 
 .notify {
@@ -156,7 +149,7 @@ header img {
 	width:90%; 
 	margin:5%; 
 	opacity:0.4;
-	border-radius:10px 0px 0px 0px
+	border-radius:10px 10px 0px 0px
 }
 
 .download p {
@@ -196,6 +189,58 @@ main a {
 	color:black;
 	border-radius:20px;
 	background-color:white
+}
+
+section h3 {
+	display:inline-block;
+	margin:2% 4%
+}
+
+section p {
+	color:#e6e6e6;
+	width:55%;
+	margin-left:0px
+}
+
+.show {
+	display:inline-block;
+	margin:0px 8%;
+	color:#e6e6e6
+}
+
+.s {
+	background-color:#00c738;
+	padding:1% 2%;
+	border-radius:50px;
+	color:black;
+	width:13%;
+	display:inline-block;
+	margin:0% 2%
+}
+
+.box {
+	width:50%;
+	background-color:#ccab08;
+	color:white;
+	border-radius:10px;
+	margin:1% 3%;
+	padding:1%
+}
+
+.nonstop {
+	color:grey;
+	font-size:13px;
+	margin:1% 3%
+}
+
+.recomed {
+	font-size:25px;
+	margin:0% 3%;
+}
+
+.row1 {
+	background-color:red;
+	width:96%;
 }
 
 footer {
