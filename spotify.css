@@ -5,42 +5,64 @@ body {
 	color:white;
 }
 
-* {
-	
+a {
+	color:white;
+	text-decoration:none;
 }
 
 header {
 	width:100%;
 	display:inline-block;
 	position:fixed;
-	background-color:red;
 	padding:10px 0%
 }
 
 header div {
 	display:inline-block;
 }
+
 .logo {
 	font-size:32px;
 	margin:2%;
 }
 
 .home {
-	font-size:28px
+	font-size:25px;
+	background-color:#292929;
+	padding:6px;
+	border-radius:50px;
+}
+
+header div:hover {
+	border:1px solid grey;
+}
+
+.searchdiv {
+	background-color:#292929;
+	border-radius:50px;
+	padding:5px 13%
 }
 
 .search {
 	font-size:26px;
-	color:grey
+	color:grey;
 }
 
 .browse {
 	font-size:28px;
 	color:grey;
+	border-left:1px solid grey
 }
 
 .save{
 	font-size:26px;
+}
+
+.savediv {
+	background-color:#292929;
+	border-radius:50px;
+	padding:1px 36px;
+	border:1px solid grey
 }
 
 .notify {
@@ -102,13 +124,13 @@ header img {
 	margin:6% auto
 }
 
-aside  button:hover {
+.library  button:hover {
 	color:white;
 	background-color:#363535;
 	border:1px solid grey
 }
 
-aside  button {
+.library  button {
 	background-color:white; 
 	padding:3%; 
 	border-radius:50px;
@@ -125,12 +147,55 @@ aside  button {
 	margin:5% 1%;
 	border-radius:10px;
 }
+
+.download  h1 {
+	margin:2% 5%
+}
+
+.download  img {
+	width:90%; 
+	margin:5%; 
+	opacity:0.4;
+	border-radius:10px 0px 0px 0px
+}
+
+.download p {
+	margin:5%
+}
+
+.app {
+	border-radius:50px;
+	color:black;
+	background-color:#00c738;
+	padding:5%;
+	width:53%;
+	margin:auto;
+}
+
+.app:hover {
+	background-color:#292929;
+	border:2px solid white;
+	color:white
+}
+
 main {
 	width:55%;
 	background-color:#292929;
 	display:inline-block;
 	margin:5% 0% 0% 21.5%;
 	border-radius:10px 10px 0px 0px;
+}
+
+nav {
+	margin:3%
+}
+
+main a {
+	margin:1%;
+	padding:10px;
+	color:black;
+	border-radius:20px;
+	background-color:white
 }
 
 footer {
@@ -147,6 +212,5 @@ section audio {
 	background-color:black;
 	width:85%;
 	padding:15px 100px;
-	bottom:0px;
-	
+	bottom:0px;	
 }
