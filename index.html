@@ -13,26 +13,35 @@
 	
 	<body>
 		<header>
-			
 			<i class="logo ri-spotify-fill" title="Spotify"></i>
-		
-			<i class="home ri-home-5-fill home" title="Home"></i>
-			
-			<div>
-				<i class="search ri-search-line"  title="Search"></i>
-				
-				<i class="browse ri-folder-open-line" title="Browse"></i>
+
+			<i class="home ri-home-5-fill" title="Home"></i>
+
+			<div class="search-box">
+				<i class="search ri-search-line" title="Search"></i>
+				<input type="text" placeholder="What do you want to play?">
+				<a href="file:///D:/HTML_and_CSS/Spotify/Browse.html"><i class="browse ri-folder-open-line" title="Browse"></i></a>
 			</div>
-			
-			<i class="save ri-arrow-down-circle-fill"></i>
-			<b>Install App</b>
-			
-			
-			<i class="notify ri-notification-4-line" title="What's New"></i>
-			
-			<i class="friends ri-team-fill" title="Listening to activity"></i>
-			
+
+			<div class="header-right">
+
+				<a href="file:///D:/HTML_and_CSS/Spotify/Premium.html"><b class="premium">Explore Premium</b></a>
+
+				<span>
+					<i class="save ri-arrow-down-circle-fill"></i>
+					<b>Install App</b>
+				</span>
+
+				<a href="file:///D:/HTML_and_CSS/Spotify/Notify.html"><i class="notify ri-notification-4-line" title="What's New"></i></a>
+
+				<button popovertarget="activity">
+					<i class="friends ri-team-fill" title="Listening to activity"></i>
+				</button>
+
+			</div>
+		
 			<img src="https://lh3.googleusercontent.com/ogw/AF2bZyj52N6_tQfRHrCYE6YCuyErg1sFHkl7W2ojBouCev1hiII=s64-c-mo" title="Vishakhaaa" alt="Profile">
+
 		</header>
 		
 		<aside class="library">
@@ -69,10 +78,10 @@
 		
 		<main>
 			<nav>
-				<a href="">All</a>
-				<a href="">Music</a>
-				<a href="">Podcasts</a>
-				<a href="">Audiobooks</a>
+				<a href="file:///D:/HTML_and_CSS/Spotify/index.html">All</a>
+				<a class="nava" href="file:///D:/HTML_and_CSS/Spotify/Music.html">Music</a>
+				<a class="nava" href="file:///D:/HTML_and_CSS/Spotify/Podcast.html">Podcasts</a>
+				<a class="nava" href="file:///D:/HTML_and_CSS/Spotify/Audiobook.html">Audiobooks</a>
 			</nav>
 			
 			<section>
@@ -94,7 +103,7 @@
 							Search
 						</div>
 						
-						<div style="display:inline-block; margin:0px 8%; color:#e6e6e6">
+						<div class="showmore">
 							Show more tips
 						</div>
 					</div>
@@ -107,6 +116,9 @@
 			
 			<div class="recomed">
 				Recommended Stations
+				<span>
+					Show all
+				</span>
 			</div>
 			
 			<section class="row1">
@@ -137,4 +149,27 @@
 			</audio>
 		</section>
 	</body>
+	
+	<footer>
+		
+	</footer>
+	
+	<div id="activity" popover>
+
+		<button popovertarget="activity"
+				popovertargetaction="hide">
+			<i class="ri-close-line"></i>
+		</button>
+
+		<h1>Check what friends are playing with the Windows app</h1>
+
+		<p>
+			Explore the tracks your friends are spinning and get inspired for your next play.
+		</p>
+
+		<img class="store" src="Images\Screenshot 2026-12-09 150145.png">
+
+		<h4>Download directly from Spotify</h4>
+
+	</div>
 </html>
