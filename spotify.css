@@ -79,13 +79,10 @@ header b {
     border-left:1px solid grey;
     padding-left:12px;
 }
-
 .header-right {
     position:absolute;
     top:12px;
     right:6%;
-	background-color:transparent;
-	text-align:center
 }
 
 .header-right > * {
@@ -116,13 +113,12 @@ header b {
 }
 
 header img {
-    border-radius:50px;
     width:30px;
-	margin:12px;
-	display:inline-block;
-    top:2px;
-	position:absolute;
+    position:absolute;
+    top:15px;
     right:2%;
+    margin:0px;
+	border-radius:50px;
 }
 
 .library {
@@ -225,12 +221,14 @@ header img {
 }
 
 main {
-	width:55%;
-	background-color:#292929;
-	overflow:visible;
-	display:inline-block;
-	margin:5% 0% 0% 21.5%;
-	border-radius:10px 10px 0px 0px;
+    width:55%;
+    height:75%;
+    background-color:#292929;
+    position:fixed;
+    top:11%;
+    left:21.5%;
+    overflow:auto;
+    border-radius:10px;
 }
 
 .showmore{
@@ -239,7 +237,7 @@ main {
 	color:#e6e6e6
 }
 
-nav {
+.nav {
 	margin:3%
 }
 
@@ -334,27 +332,7 @@ section p {
 .nonstop {
 	color:grey;
 	font-size:13px;
-	margin:1% 3%
-}
-
-.recomed {
-	font-size:25px;
-	margin:0% 3%;
-}
-
-.row1 {
-	background-color:red;
-	width:96%;
-	margin:
-}
-
-footer {
-	width:55%;
-	background-color:#292929;
-	height:30%;
-	display:inline-block;
-	margin:0px 0px 6.5% 21.5%;
-	border-radius:0px 0px 10px 10px;
+	margin:2% 3%
 }
 
 section audio {
@@ -363,4 +341,28 @@ section audio {
 	width:85%;
 	padding:15px 100px;
 	bottom:0px;	
+}
+
+.recomend h2:hover {
+	text-decoration:underline
+}	
+
+.recomend {
+    width:100%;
+    margin-bottom:20px;
+}
+
+.recomend h2 {
+    display:inline-block;
+	margin-left:3%
+}
+
+.recomend b:hover {
+	text-decoration:underline
+}
+
+.recomend b {
+    display:inline-block;
+	margin-left:48%;
+	color:grey
 }

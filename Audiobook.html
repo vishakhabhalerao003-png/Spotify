@@ -2,13 +2,153 @@
 <html>
 	<head>
 		<title>
-			Audiobook
+			Spotify
 		</title>
 		
-		<link rel="stylesheet" href="Audiobook.css">
+		<link rel="stylesheet" href="spotify.css">
+		
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.9.1/remixicon.css" integrity="sha512-FdAV4hphiNQnSV3CopyZQ5GY8ZNiwmI0pGo8meKtmmKjtiro8TNuRB6tqanbQo+tMGRcYxYJkBT5lQTe/3oTlQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
+	
 	</head>
 	
 	<body>
-	
+		<header>
+			<i class="logo ri-spotify-fill" title="Spotify"></i>
+
+			<i class="home ri-home-5-fill" title="Home"></i>
+
+			<div class="search-box">
+				<i class="search ri-search-line" title="Search"></i>
+				<input type="text" placeholder="What do you want to play?">
+				<a href="file:///D:/HTML_and_CSS/Spotify/Browse.html"><i class="browse ri-folder-open-line" title="Browse"></i></a>
+			</div>
+
+			<div class="header-right">
+
+				<a href="file:///D:/HTML_and_CSS/Spotify/Premium.html"><b class="premium">Explore Premium</b></a>
+
+				<span>
+					<i class="save ri-arrow-down-circle-fill"></i>
+					<b>Install App</b>
+				</span>
+				
+				<a href="file:///D:/HTML_and_CSS/Spotify/Notify.html"><i class="notify ri-notification-4-line" title="What's New"></i></a>
+
+				<button popovertarget="activity">
+					<i class="friends ri-team-fill" title="Listening to activity"></i>
+				</button>
+
+			</div>
+		
+			<img src="https://lh3.googleusercontent.com/ogw/AF2bZyj52N6_tQfRHrCYE6YCuyErg1sFHkl7W2ojBouCev1hiII=s64-c-mo" title="Vishakhaaa" alt="Profile">
+
+		</header>
+		
+		<aside class="library">
+
+			<h3 class="library-head" title="Collapse Your Library">Your Library</h3>
+			
+			<i class="ri-add-line" title="Create a playlist, folder or Jam"></i>
+
+			<div class="library-card">
+				<h4>Create your first playlist</h4>
+				<p>It's easy, we'll help you</p>
+				<button><b>Create playlist</b></button>
+			</div>
+
+			<div class="library-card">
+				<h4>Let's find some podcasts to follow</h4>
+				<p>We'll keep you updated on new episodes</p>
+				<button><b>Browse podcasts</b></button>
+			</div>
+
+		</aside>
+		
+		<aside class="download">
+			<img src="Images\Screenshot 2026-12-06 163408.png">
+			
+			<h1>Download <br>Spotify <br>for Windows</h1>
+			
+			<p>Enjoy high-quality audio, offline playback and a lively friend feed to stay in tune with your friends’ favourites.</p>
+			
+			<div class="app">
+				<b>Download the free app</b>
+			</div>
+		</aside>
+		
+		<main>
+			<div class="nav">
+				<a href="file:///D:/HTML_and_CSS/Spotify/index.html">All</a>
+				<a class="nava" href="file:///D:/HTML_and_CSS/Spotify/Music.html">Music</a>
+				<a class="nava" href="file:///D:/HTML_and_CSS/Spotify/Podcast.html">Podcasts</a>
+				<a class="nava" href="file:///D:/HTML_and_CSS/Spotify/Audiobook.html">Audiobooks</a>
+			</div>
+			
+			<section>
+				<div>
+					
+					<h3>Getting started</h3> 
+					
+					<i class="ri-arrow-left-wide-fill"></i>
+					<i class="ri-arrow-right-wide-fill"></i>
+					
+					<div class="box">
+						<h1>1. Start playing</h1>
+						
+						<p>
+							Search, browse and play your favourite artists and creators.
+						</p>
+						
+						<div class="s">
+							Search
+						</div>
+						
+						<div class="showmore">
+							Show more tips
+						</div>
+						
+					</div>
+				</div>
+			</section>
+			
+			<div class="nonstop">
+				Non-stop music based on your favourite songs and artists.
+			</div>			
+			
+			<div class="recomend">
+				<h2>Recommended Stations</h2>
+				<b>Show all</b>
+			</div>
+			
+			<section>
+				
+			</section>
+		</main>
+		
+		<section>
+			<audio controls muted >
+				<source src="" type="audio/mp3">
+			</audio>
+		</section>
+
+		<div id="activity" popover>
+
+			<button popovertarget="activity"
+					popovertargetaction="hide">
+				<i class="ri-close-line"></i>
+			</button>
+
+			<h1>Check what friends are playing with the Windows app</h1>
+
+			<p>
+				Explore the tracks your friends are spinning and get inspired for your next play.
+			</p>
+
+			<img class="store" src="Images\Screenshot 2026-12-09 150145.png">
+
+			<h4>Download directly from Spotify</h4>
+
+		</div>
+		
 	</body>
 </html>
