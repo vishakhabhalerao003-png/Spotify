@@ -487,11 +487,6 @@ section p {
 	margin-bottom:35px;
 	padding-bottom:35px;
 	border-bottom:1px solid #555;
-	background-color:green
-}
-
-.3 {
-	
 }
 
 .footer-list {
@@ -499,7 +494,6 @@ section p {
 	height:100%;
 	display:inline-block;
 	margin-right:1%;
-	background-color:yellow
 }
 
 .footer-list h3 {
@@ -560,26 +554,6 @@ section p {
 
 .legal a:hover {
 	color:green;
-}
-
-.podcast {
-	height:80%
-}
-
-.pod {
-	font-size:68px;
-	margin:15% 35%
-}
-
-.pod2 {
-	font-size:39px;
-	text-align:center;
-	margin-top:12%;
-}
-
-.pod3 {
-	font-size:18px;
-	margin:2%;
 }
 
 .browse {
@@ -681,14 +655,18 @@ section p {
 }
 
 .notifysec h1 {
-	margin:6% 0% 0% 2%;
+	margin:6% 0% 0% 4%;
 
 }
 
-.notifysec p {
-	margin:1% 0% 2% 2%;
+.d1 {
+	margin:1% 0% 2% 4%;
 	color:grey;
-	width:85%
+	width:85%;
+}
+
+.d2 p {
+	margin:2%
 }
 
 .mbox {
@@ -697,7 +675,7 @@ section p {
 	background-color:#292929;
 	border-radius:50px;
 	display:inline-block;
-	margin:1% 2%
+	margin:1% 4%
 }
 
 .mbox:hover {
@@ -830,9 +808,49 @@ section p {
     font-size:15px;
 }
 
+.more-payment {
+    display:block;
+    position:relative;
+}
+
+.more-payment p {
+    color:white;
+    text-decoration:underline;
+    margin:20px 0;
+}
+
+.payment-popup {
+    width:500px;
+    background-color:white;
+    color:black;
+    padding:25px;
+    border-radius:20px;
+    position:absolute;
+    top:100%;
+    left:50%;
+    margin-left:-250px;
+    display:none;
+    z-index:5;
+    text-align:left;
+}
+
+.more-payment:hover .payment-popup {
+    display:block;
+}
+
+.payment-item {
+    display:inline;
+    margin:1%;
+}
+
+.payment-item img {
+    width:35%;
+    height:100%;;
+}
+
 .premium-plan {
-    width:78%;
-    background-color:#242424;
+    width:50%;
+    background-color:#292929;
     border-radius:12px;
     margin:45px auto;
     padding:25px;
@@ -846,7 +864,7 @@ section p {
     font-size:16px;
     margin:-25px -25px 35px;
     border-radius:12px 0px 12px 0px;
-	width:26%
+	width:38%
 }
 
 .premium-plan h2 {
@@ -872,14 +890,11 @@ section p {
     margin:8px 0px;
 }
 
-.premium-plan hr {
-    border:1px solid #444444;
-    margin:25px 0px;
-}
 
 .premium-plan ul {
     padding-left:25px;
     margin:25px 0px;
+	border-top:1px solid #444444;
 }
 
 .premium-plan li {
@@ -890,12 +905,49 @@ section p {
 
 .plan-button {
     display:block;
-    background-color:#1ed760;
     color:black;
     text-align:center;
     padding:17px 10px;
     border-radius:50px;
     margin:30px 0px 20px;
+}
+
+.platinum-plan > .plan-button {
+	background-color:#eaff00
+}
+
+.standard-plan > .plan-button {
+	background-color:#1ed760
+}
+
+.Student-plan > .plan-button {
+	background-color:#99F0ED
+}
+
+.Student-plan > .plan-offer {
+    background-color:#99F0ED;
+  
+	width:38%
+}
+
+.Student-plan h2 {
+    font-size:19px;
+    margin:15px 0px;
+}
+
+.Student-plan h1 {
+    font-size:34px;
+    margin:20px 0px;
+	color:#99F0ED
+}
+
+.Student-plan h1 {
+    font-size:34px;
+    margin:20px 0px;
+}
+
+.Student-plan span {
+	color:grey
 }
 
 .plan-button:hover {
@@ -908,4 +960,93 @@ section p {
     font-size:11px;
     text-align:center;
     margin:12px auto;
+}
+
+.plan-terms a,
+.premium-terms a {
+	text-decoration:underline
+}
+
+.offers {
+    width:95%;
+    margin:60px auto;
+    text-align:center;
+}
+
+.offers h1 {
+    font-size:30px;
+    margin:25px;
+}
+
+.offers p {
+    width:100%;
+    text-align:center;
+}
+
+.comparison-table {
+    width:95%;
+    margin:40px auto;
+    text-align:center;
+}
+
+.comparison-header {
+    width:100%;
+    padding:20px 0px;
+    border-bottom:2px solid #888888;
+}
+
+.comparison-header span {
+    display:inline-block;
+    width:25%;
+    font-size:17px;
+}
+
+.comparison-header span:first-child {
+    width:45%;
+    text-align:left;
+}
+
+.comparison-row {
+    width:100%;
+    position:relative;
+    padding:30px 0px;
+    border-bottom:1px solid #777777;
+    box-sizing:border-box;
+}
+
+.comparison-row:hover {
+    background-color:#292929;
+}
+
+.comparison-row > span {
+    display:inline-block;
+    width:25%;
+    font-size:16px;
+}
+
+.comparison-feature {
+    width:45% !important;
+    text-align:left;
+    text-decoration:underline;
+}
+
+.feature-tip {
+    display:none;
+    position:absolute;
+    bottom:85%;
+    left:2%;
+    background-color:white;
+    color:black;
+    padding:12px;
+    border-radius:10px;
+    width:300px;
+    text-align:left;
+    font-size:14px;
+    z-index:4;
+}
+
+.comparison-feature:hover 
+.feature-tip {
+    display:block;
+	text-align:center;
 }
