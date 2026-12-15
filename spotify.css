@@ -305,40 +305,45 @@ header img {
 }
 
 .cover {
-    width:22%;
-    display:inline-block;
-    position:relative;
-    padding:8px;
-    box-sizing:border-box;
-    margin:0px 0.5%;
-    border-radius:12px;
+	width:22%;
+	display:inline-block;
+	position:relative;
+	padding:8px;
+	box-sizing:border-box;
+	margin:0px 0.5%;
+	border-radius:12px;
 }
 
 .cover > img {
-    width:100%;
-    margin:0px;
-    display:block;
-    border-radius:10px;
+	width:100%;
+	margin:0px;
+	display:block;
+	border-radius:10px;
 }
 
-.cover > img.round {
-    border-radius:50%;
+.cover > img .round {
+	border-radius:50%;
 }
 
 .cover:hover {
-    background-color:#232529;
+	background-color:#232529;
 }
 
 .cover p {
-    color:#b3b3b3;
-    width:95%;
-    margin:10px auto;
-    text-align:center;
-    font-size:13px;
+	color:#b3b3b3;
+	width:95%;
+	margin:10px auto;
+	text-align:center;
+	font-size:13px;
 }
 
 .cover:hover p {
-    color:white;
+	color:white;
+}
+
+.cover h4 {
+	font-size:18px;
+	text-align:center
 }
 
 .play {
@@ -491,7 +496,6 @@ section p {
 
 .footer-list {
 	width:18%;
-	height:100%;
 	display:inline-block;
 	margin-right:1%;
 }
@@ -820,18 +824,12 @@ section p {
 }
 
 .payment-popup {
-    width:500px;
     background-color:white;
-    color:black;
-    padding:25px;
     border-radius:20px;
-    position:absolute;
-    top:100%;
-    left:50%;
-    margin-left:-250px;
     display:none;
-    z-index:5;
-    text-align:left;
+	padding:12px;
+	width:30%;
+	margin:auto
 }
 
 .more-payment:hover .payment-popup {
@@ -844,8 +842,7 @@ section p {
 }
 
 .payment-item img {
-    width:35%;
-    height:100%;;
+    width:45px;
 }
 
 .premium-plan {
@@ -983,70 +980,290 @@ section p {
     text-align:center;
 }
 
-.comparison-table {
-    width:95%;
-    margin:40px auto;
-    text-align:center;
+.podcast-section {
+    width: 100%;
+    padding: 35px 20px;
+    text-align: center;
 }
 
-.comparison-header {
+.podcast-card {
+    width: 85%;
+    padding: 22px;
+    border-radius: 16px;
+    box-sizing: border-box;
+    color: white;
+    margin: 0 auto 45px;
+    text-align: left;
+}
+
+.podcast-one {
+    background: #51494b;
+}
+
+.podcast-heading {
+    margin-bottom: 30px;
+    overflow: hidden;
+	display:inline-block
+}
+
+.podcast-heading img {
+    width: 110px;
+    border-radius: 8px;
+    margin-right: 22px;
+	display:inline-block
+}
+
+.podcast-heading h2 {
+    font-size: 25px;
+    margin: 0 0 12px;
+}
+
+.podcast-heading p {
+    font-size: 16px;
+    color: #dedede;
+    margin: 0;
+}
+
+.podcast-image {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.podcast-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.podcast-image:hover img {
+    width: 98%;
+}
+
+.podcast-controls {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    text-align: right;
+    display: none;
+}
+
+.podcast-image:hover .podcast-controls {
+    display: block;
+}
+
+.podcast-controls i {
+    font-size: 30px;
+    color: white;
+    margin-left: 15px;
+}
+
+.podcast-controls i:last-child {
+    font-size: 55px;
+}
+
+.podcast-details {
+    margin-top: 25px;
+    padding: 0 10px;
+    color: #dedede;
+    font-size: 16px;
+    overflow: hidden;
+}
+
+.podcast-details p {
+    margin: 5px 0;
+}
+
+.podcast-details b {
+    color: white;
+}
+
+.artist-page {
     width:100%;
-    padding:20px 0px;
-    border-bottom:2px solid #888888;
+    padding-bottom:30px;
 }
 
-.comparison-header span {
-    display:inline-block;
-    width:25%;
+.artist-banner {
+    width:100%;
+    height:350px;
+    position:relative;
+    overflow:hidden;
+}
+
+.artist-banner img {
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.artist-info {
+    position:absolute;
+    bottom:35px;
+    left:3%;
+}
+
+.artist-info h1 {
+    font-size:65px;
+    margin:10px 0px;
+}
+
+.artist-info h3 {
+    margin:15px 0px;
+}
+
+.artist-info p {
+    color:white;
     font-size:17px;
 }
 
-.comparison-header span:first-child {
-    width:45%;
-    text-align:left;
+.artist-actions {
+    width:95%;
+	margin:2%;
+	display:inline
 }
 
-.comparison-row {
+.artist-actions  i {
+	color:grey;
+	font-size:28px;
+	display:inline;
+	margin:0% 1%
+}
+
+.shuff {
+    font-size:62px;
+    color:#1ed760;
+    margin-right:0px;
+	display:inline
+}
+
+.artist-actions button {
+    background-color:transparent;
+    color:white;
+    border:1px solid grey;
+    border-radius:50px;
+    padding:12px 30px;
+    font-size:16px;
+    margin-right:20px;
+}
+
+.artist-heading {
+    margin:25px 3%;
+}
+
+.song-list {
+    width:95%;
+    margin:auto;
+}
+
+.song {
     width:100%;
-    position:relative;
-    padding:30px 0px;
-    border-bottom:1px solid #777777;
+    padding:12px;
     box-sizing:border-box;
+    display:inline-block;
 }
 
-.comparison-row:hover {
+.song:hover {
     background-color:#292929;
 }
 
-.comparison-row > span {
+.song > span {
     display:inline-block;
-    width:25%;
-    font-size:16px;
+    width:7%;
+    color:#b3b3b3;
+    font-size:15px;
 }
 
-.comparison-feature {
-    width:45% !important;
-    text-align:left;
-    text-decoration:underline;
+.song img {
+    width:55px;
+    height:55px;
+    border-radius:5px;
+    display:inline-block;
 }
 
-.feature-tip {
-    display:none;
-    position:absolute;
-    bottom:85%;
-    left:2%;
+.song-info {
+    display:inline-block;
+    width:43%;
+    margin-left:15px;
+}
+
+.song-info b {
+    color:white;
+}
+
+.song-info p {
+    color:grey;
+    margin:5px 0px;
+}
+
+.see-more {
+    color:grey;
+    margin:20px 4%;
+}
+
+.discography {
+    width:95%;
+    margin:60px auto;
+}
+
+.discography-heading {
+    width:100%;
+    margin-bottom:25px;
+}
+
+.discography-heading h2 {
+    display:inline-block;
+    width:75%;
+}
+
+.discography-heading b {
+    color:grey;
+}
+
+.discography-options {
+    margin-bottom:35px;
+}
+
+.discography-options button {
+    background-color:#292929;
+    color:white;
+    border:none;
+    border-radius:50px;
+    padding:12px 20px;
+    margin-right:8px;
+}
+
+.discography-options button:first-child {
     background-color:white;
     color:black;
-    padding:12px;
-    border-radius:10px;
-    width:300px;
-    text-align:left;
-    font-size:14px;
-    z-index:4;
 }
 
-.comparison-feature:hover 
-.feature-tip {
-    display:block;
-	text-align:center;
+.album-list {
+    width:100%;
+}
+
+.album {
+    width:23%;
+    display:inline-block;
+    padding:5px;
+    box-sizing:border-box;
+    border-radius:10px;
+}
+
+.album:hover {
+    background-color:#292929;
+}
+
+.album img {
+    width:100%;
+    border-radius:8px;
+}
+
+.album h3 {
+    margin:10px 0px;
+}
+
+.album p {
+    color:grey;
+    font-size:14px;
 }
