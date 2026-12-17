@@ -115,7 +115,6 @@ main {
     background-color:transparent;
     border:none;
     color:white;
-    outline:none;
     padding:5px;
 }
 
@@ -331,10 +330,10 @@ header img {
 
 .cover p {
 	color:#b3b3b3;
-	width:95%;
-	margin:10px auto;
-	text-align:center;
-	font-size:13px;
+    width:100%;
+    margin:10px auto;
+    text-align:center;
+    font-size:13px;
 }
 
 .cover:hover p {
@@ -342,8 +341,9 @@ header img {
 }
 
 .cover h4 {
-	font-size:18px;
-	text-align:center
+	font-size:15px;
+    text-align:center;
+    margin:10px
 }
 
 .play {
@@ -498,6 +498,9 @@ section p {
 	width:18%;
 	display:inline-block;
 	margin-right:1%;
+	height:300px;
+	overflow:hidden;
+	
 }
 
 .footer-list h3 {
@@ -525,6 +528,9 @@ section p {
 .social {
 	width:15%;
 	display:inline-block;
+	height:300px;
+	overflow:hidden;
+	padding-top:6%
 }
 
 .social i {
@@ -622,19 +628,19 @@ section p {
 }
 
 .audiobooks {
-    background-color:#203299;
+    background-color:#283EA3;
 }
 
 .events {
-    background-color:#8C18D8;
+    background-color:#8400E7;
 }
 
 .forYou {
-    background-color:#26417E;
+    background-color:#1E3264;
 }
 
-.26 {
-    background-color:#121212;
+.last {
+    background-color:#1E1F1C;
 }
 
 .bi {
@@ -981,13 +987,13 @@ section p {
 }
 
 .podcast-section {
-    width: 100%;
+    width: 93%;
     padding: 35px 20px;
     text-align: center;
 }
 
 .podcast-card {
-    width: 85%;
+    width: 70%;
     padding: 22px;
     border-radius: 16px;
     box-sizing: border-box;
@@ -1000,28 +1006,48 @@ section p {
     background: #51494b;
 }
 
+.podcast-two {
+    background:darkred;
+}
+
+.podcast-three {
+    background:#bf6119;
+}
+
 .podcast-heading {
-    margin-bottom: 30px;
-    overflow: hidden;
-	display:inline-block
+	width:100%;
+	height:130px;
+	position:relative;
+    margin-bottom:30px;
 }
 
 .podcast-heading img {
-    width: 110px;
-    border-radius: 8px;
-    margin-right: 22px;
-	display:inline-block
+    width:110px;
+    border-radius:8px;
+    position:absolute;
+    top:0px;
+    left:0px;
 }
 
 .podcast-heading h2 {
-    font-size: 25px;
-    margin: 0 0 12px;
+	position:absolute;
+	top:0px;
+	left:132px;
+	margin:0px;
+	width:75%
 }
 
 .podcast-heading p {
-    font-size: 16px;
-    color: #dedede;
-    margin: 0;
+    position:absolute;
+    top:85px;
+    left:132px;
+    margin:0px;
+	font-size:13px
+}
+
+.podcast-heading h2:hover , 
+.podcast-heading p:hover {
+	text-decoration:underline;
 }
 
 .podcast-image {
@@ -1039,44 +1065,49 @@ section p {
 
 .podcast-image:hover img {
     width: 98%;
+	border-radius:10px
 }
 
 .podcast-controls {
-    position: absolute;
-    bottom: 20px;
-    right: 20px;
-    text-align: right;
-    display: none;
+	display:none;
+    text-align:right;
+    margin-top:15px;
 }
 
-.podcast-image:hover .podcast-controls {
+.podcast-details:hover 
+.podcast-controls {
     display: block;
 }
 
 .podcast-controls i {
-    font-size: 30px;
-    color: white;
-    margin-left: 15px;
+    font-size:30px;
+    color:white;
+    margin-left:15px;
 }
 
 .podcast-controls i:last-child {
     font-size: 55px;
 }
 
-.podcast-details {
-    margin-top: 25px;
-    padding: 0 10px;
-    color: #dedede;
-    font-size: 16px;
-    overflow: hidden;
+.podcast-details a {
+    color:#ffffff;
+    text-decoration:none;
+}
+
+.podcast-details a:hover {
+    text-decoration:underline;
+    color:grey;
 }
 
 .podcast-details p {
-    margin: 5px 0;
+    margin:8px 0px;
 }
 
-.podcast-details b {
-    color: white;
+.podcast-details {
+	margin-top:25px;
+    padding:0 10px;
+    color:#dedede;
+    font-size:16px;
 }
 
 .artist-page {
@@ -1266,4 +1297,117 @@ section p {
 .album p {
     color:grey;
     font-size:14px;
+}
+
+.comparison {
+    width: 85%;
+    margin: 50px auto;
+    color: white;
+}
+
+.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.compare-table th {
+    height: 85px;
+    padding: 12px;
+    font-size: 17px;
+}
+
+.feature-heading {
+    width: 60%;
+    text-align: left;
+}
+
+.free-heading {
+    width: 20%;
+}
+
+.standard-heading {
+    width: 25%;
+    background-color: #191919;
+}
+
+.line {
+    font-size: 26px;
+	text-align:center
+}
+
+.icon {
+	text-align:center
+}
+
+.compare-table td {
+    height: 65px;
+    padding: 10px;
+    border-top: 1px solid #444;
+    font-size: 15px;
+}
+
+.compare-table tr:hover td {
+    background-color: #242424;
+}
+
+.bottom-player {
+    width:100%;
+    height:90px;
+    background-color:black;
+    position:fixed;
+    bottom:0px;
+    left:0px;
+    z-index:1000;
+}
+
+.player-controls {
+    width:100%;
+    position:absolute;
+    top:12px;
+    text-align:center;
+    color:#b3b3b3;
+}
+
+.player-controls i {
+    font-size:19px;
+    margin:0px 12px;
+    cursor:pointer;
+}
+
+.player-controls .play-button {
+    font-size:38px;
+    color:white;
+}
+
+.player-progress {
+    width:33%;
+    height:4px;
+    background-color:#535353;
+    border-radius:5px;
+    position:absolute;
+    top:70px;
+    left:34%;
+}
+
+.progress-line {
+    width:0%;
+    height:4px;
+    background-color:white;
+}
+
+.player-volume {
+    position:absolute;
+    right:20px;
+    top:35px;
+    color:#b3b3b3;
+}
+
+.player-volume i {
+    font-size:18px;
+    margin:0px 8px;
+}
+
+.player-volume input {
+    width:100px;
+    accent-color:white;
 }

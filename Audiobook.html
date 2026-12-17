@@ -99,7 +99,7 @@
 					<div class="cover">
 						<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzKrdFDdOXBdhR7ndMNTIrpI9dsm7E8Bza4At6-HMpbw&s=10">
 					
-						<h4>Atomic Habits</h4>
+						<h4 class="name">Atomic Habits</h4>
 						
 						<p>James Clear</p>
 					
@@ -108,7 +108,7 @@
 					<div class="cover">
 						<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAS4BesMWSzFh_gBj1gSh5KbZxjQWoE87AdpvNsb4u5Q&s=10">
 						
-						<h4>The court of Thornes and Roses </h4>
+						<h4 class="name">The court of Thornes and Roses </h4>
 						
 						<p>Sara J. Maas</p>
 					
@@ -239,12 +239,30 @@
 			</footer>
 		</main>
 		
-		<section>
-			<audio controls muted >
-				<source src="" type="audio/mp3">
-			</audio>
-		</section>
+		<div class="bottom-player">
 
+			<div class="player-controls">
+				<i class="ri-shuffle-line"></i>
+				<i class="ri-skip-back-fill"></i>
+				<i class="ri-pause-circle-fill play-button"></i>
+				<i class="ri-skip-forward-fill"></i>
+				<i class="ri-repeat-line"></i>
+			</div>
+
+			<div class="player-progress">
+				<div class="progress-line"></div>
+			</div>
+
+			<div class="player-volume">
+				<i class="ri-play-list-2-line"></i>
+				<i class="ri-computer-line"></i>
+				<i class="ri-volume-up-line"></i>
+				<input type="range" min="0" max="100" value="70">
+				<i class="ri-fullscreen-line"></i>
+			</div>
+
+		</div>
+		
 		<div id="activity" popover>
 
 			<button popovertarget="activity"

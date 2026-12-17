@@ -108,7 +108,7 @@
 						<img src="Images\Screenshot 2026-12-12 141457.png">
 					</div>
 
-					<div class="browse-card 26">
+					<div class="last browse-card">
 						<h2>2026 in Music</h2>
 						<img src="Images\Screenshot 2026-12-12 141504.png">
 					</div>
@@ -185,12 +185,30 @@
 			</footer>
 		</main>
 		
-		<section>
-			<audio controls muted >
-				<source src="" type="audio/mp3">
-			</audio>
-		</section>
+		<div class="bottom-player">
 
+			<div class="player-controls">
+				<i class="ri-shuffle-line"></i>
+				<i class="ri-skip-back-fill"></i>
+				<i class="ri-pause-circle-fill play-button"></i>
+				<i class="ri-skip-forward-fill"></i>
+				<i class="ri-repeat-line"></i>
+			</div>
+
+			<div class="player-progress">
+				<div class="progress-line"></div>
+			</div>
+
+			<div class="player-volume">
+				<i class="ri-play-list-2-line"></i>
+				<i class="ri-computer-line"></i>
+				<i class="ri-volume-up-line"></i>
+				<input type="range" min="0" max="100" value="70">
+				<i class="ri-fullscreen-line"></i>
+			</div>
+
+		</div>
+		
 		<div id="activity" popover>
 
 			<button popovertarget="activity"
