@@ -1046,6 +1046,7 @@ section p {
 }
 
 .podcast-heading h2:hover , 
+
 .podcast-heading p:hover {
 	text-decoration:underline;
 }
@@ -1165,7 +1166,11 @@ section p {
     font-size:62px;
     color:#1ed760;
     margin-right:0px;
-	display:inline
+	display:inline;
+}
+
+.shuff:hover {
+	font-size:68px
 }
 
 .artist-actions button {
